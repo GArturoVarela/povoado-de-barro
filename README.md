@@ -10,6 +10,9 @@ Jogo educativo de História, em pixel art, ambientado em Çatalhöyük, povoado 
 
 **Jogar:** <https://garturovarela.github.io/povoado-de-barro/>
 
+> ### 🎮 Faço jogos sob encomenda
+> Entre em contato: **(28) 99920-2418**
+
 ## Missão
 
 > Como a vida das pessoas mudou quando elas passaram a plantar e a criar animais?
@@ -45,7 +48,7 @@ O jogo funciona em qualquer navegador atual, sem instalação e sem cadastro. Ta
   - Murat Özsoy 1958, sítio de Çatalhöyük sob o abrigo de proteção, sob licença CC BY-SA 4.0.
 - As personagens do jogo são fictícias e foram inspiradas no contexto histórico.
 
-**Contato:** a.varela.2015@hotmail.com · Instagram [@arturo.varela06](https://www.instagram.com/arturo.varela06/)
+**Contato:** a.varela.2015@hotmail.com · Instagram [@arturo.varela06](https://www.instagram.com/arturo.varela06/) · Telefone (28) 99920-2418
 
 ## Como citar
 
