@@ -1,0 +1,27 @@
+﻿cff-version: 1.2.0
+message: "Se usar este jogo em aulas, pesquisas ou publicações, cite-o como indicado abaixo."
+title: "O Segredo do Povoado de Barro"
+type: software
+version: "1.0"
+date-released: 2026-12-22
+authors:
+  - given-names: Arturo
+    family-names: Varela
+    affiliation: "Universidade do Estado de Minas Gerais (UEMG), Unidade Ubá"
+abstract: >-
+  Jogo educativo de História, em pixel art, ambientado em Çatalhöyük
+  (atual Turquia), por volta de 6500 a.C. O jogador explora o povoado, os
+  campos e duas casas e reúne sete fontes para responder como a vida das
+  pessoas mudou quando elas passaram a plantar e a criar animais, no
+  período Neolítico.
+keywords:
+  - ensino de História
+  - jogo educativo
+  - Neolítico
+  - Çatalhöyük
+  - agricultura
+  - pastoreio
+  - anos finais do Ensino Fundamental
+license: CC-BY-NC-4.0
+url: "https://garturovarela.github.io/povoado-de-barro/"
+repository-code: "https://github.com/GArturoVarela/povoado-de-barro"
