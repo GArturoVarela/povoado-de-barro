@@ -2,6 +2,7 @@
 
 [![Jogar agora](https://img.shields.io/badge/jogar-online-8a4b1f)](https://garturovarela.github.io/povoado-de-barro/)
 [![Licença: CC BY-NC 4.0](https://img.shields.io/badge/licen%C3%A7a-CC%20BY--NC%204.0-lightgrey)](https://creativecommons.org/licenses/by-nc/4.0/deed.pt-br)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25539707.svg)](https://doi.org/10.5281/zenodo.25539707)
 
 ![Povoado de casas de barro coladas umas nas outras, ao lado do título do jogo](preview.png)
 
@@ -48,8 +49,9 @@ O jogo funciona em qualquer navegador atual, sem instalação e sem cadastro. Ta
 
 ## Como citar
 
-VARELA, Arturo. *O Segredo do Povoado de Barro*. Versão 1.0. 2026. Jogo educativo. Disponível em: https://garturovarela.github.io/povoado-de-barro/.
+VARELA, Arturo. *O Segredo do Povoado de Barro*. Versão 1.0. 2026. Jogo educativo. Disponível em: https://garturovarela.github.io/povoado-de-barro/. DOI: 10.5281/zenodo.25539707.
 
 ## Licença
 
 Este jogo está licenciado sob a [Creative Commons Atribuição-NãoComercial 4.0 Internacional (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/deed.pt-br). É permitido usar, copiar e adaptar o jogo, inclusive em escolas e cursos, desde que o autor seja creditado e que o uso não tenha fins comerciais. As imagens de terceiros mantêm suas licenças originais.
+
