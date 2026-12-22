@@ -1,4 +1,4 @@
-﻿# O Segredo do Povoado de Barro
+# O Segredo do Povoado de Barro
 
 [![Jogar agora](https://img.shields.io/badge/jogar-online-8a4b1f)](https://garturovarela.github.io/povoado-de-barro/)
 [![Licença: CC BY-NC 4.0](https://img.shields.io/badge/licen%C3%A7a-CC%20BY--NC%204.0-lightgrey)](https://creativecommons.org/licenses/by-nc/4.0/deed.pt-br)
@@ -30,7 +30,7 @@ Para responder, o jogador procura sete fontes: os grãos guardados, a pastora e 
 
 ## Uso em sala de aula
 
-O jogo foi pensado para o 6º ano do Ensino Fundamental, em atividades de exploração em duplas com registro no caderno. Uma partida completa dura de 25 a 40 minutos. Os códigos da BNCC devem ser conferidos no documento oficial e no currículo da rede.
+O jogo foi pensado para o 6º ano do Ensino Fundamental, em atividades de exploração em duplas com registro no caderno. Uma partida completa dura de 25 a 40 minutos. Habilidades da BNCC relacionadas (História, 6º ano): EF06HI02, EF06HI05 e EF06HI07, conferidas no documento oficial do MEC. Há um [plano de aula em PDF](https://garturovarela.github.io/serie-o-segredo/povoado-de-barro.pdf).
 
 O jogo funciona em qualquer navegador atual, sem instalação e sem cadastro. Também pode ser usado sem internet: basta baixar o arquivo `index.html` e abri-lo no navegador.
 
